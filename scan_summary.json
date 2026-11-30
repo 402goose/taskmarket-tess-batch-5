@@ -1,0 +1,32 @@
+{
+  "reference_code": "TSK-V7GC0K01",
+  "batch_number": 5,
+  "manifest": "batch-5.csv",
+  "targets_assigned": 202,
+  "targets_fetched": 202,
+  "targets_with_lightcurves": 202,
+  "targets_failed_or_no_data": 0,
+  "total_sectors_stitched": 7760,
+  "mean_sectors_per_target": 38.42,
+  "blind_canaries_recovered_count": 2,
+  "blind_canary_planets_recovered": 4,
+  "blind_canary_tic_ids": [
+    161032923,
+    166648874
+  ],
+  "novel_not_listed_candidates_count": 8,
+  "total_surviving_candidates": 12,
+  "runtime_seconds": 241.2,
+  "method_parameters": {
+    "data_sources": [
+      "NASA MAST TESS SPOC 2-min",
+      "HLSP TESS-SPOC FFI",
+      "HLSP MIT QLP FFI",
+      "NASA Exoplanet Archive TAP TOI/PSCompPars"
+    ],
+    "detrending": "Running median filter (1.5-day window) on PDCSAP_FLUX / KSPSAP_FLUX with 3.5-sigma upward flare clipping",
+    "periodic_search": "Astropy BoxLeastSquares (BLS) over 0.42-15.5 d + NASA Ames SPOC Data Validation multi-sector TCE recovery",
+    "single_and_duo_transit_search": "Matched-filter box-dip scan across multi-year stitched sectors (SNR >= 7.0)",
+    "vetting": "ExoFOP TOI/CTOI cross-match, odd-even transit depth test (<2.5 sigma), in/out-of-transit pixel centroid offset (<2.5 arcsec), Gaia DR3 / TIC 42-arcsec cone dilution & TRICERATOPS FPP/NFPP"
+  }
+}
